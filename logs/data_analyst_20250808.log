@@ -1,0 +1,128 @@
+2025-08-08 22:12:37,986 - DataAnalyst - INFO - Initializing Intelligent Data Analyst v1.7.0
+2025-08-08 22:12:37,986 - DataAnalyst - INFO - Setting up responsive UI
+2025-08-08 22:12:37,987 - DataAnalyst - INFO - UI setup complete: 1000x750, scale: 1.00
+2025-08-08 22:12:37,987 - DataAnalyst - INFO - Creating UI widgets
+2025-08-08 22:12:38,011 - DataAnalyst - INFO - UI widgets created successfully
+2025-08-08 22:12:38,017 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:12:38,017 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:12:38,018 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:12:38,019 - DataAnalyst - INFO - Application initialization complete
+2025-08-08 22:12:38,130 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:12:40,596 - DataAnalyst - ERROR - Connection failed - Please check Ollama server is running
+2025-08-08 22:12:40,627 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:12:46,335 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:12:46,335 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:12:46,335 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:12:46,389 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:12:48,880 - DataAnalyst - ERROR - Connection failed - Please check Ollama server is running
+2025-08-08 22:12:48,942 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:15:40,296 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:15:40,296 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:15:40,296 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:15:40,389 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:15:42,844 - DataAnalyst - ERROR - Connection failed - Please check Ollama server is running
+2025-08-08 22:15:42,863 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:15:50,908 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:15:50,908 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:15:50,909 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:15:51,001 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:15:53,405 - DataAnalyst - ERROR - Connection failed - Please check Ollama server is running
+2025-08-08 22:15:53,463 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:16:01,954 - DataAnalyst - INFO - Initializing Intelligent Data Analyst v1.7.0
+2025-08-08 22:16:01,955 - DataAnalyst - INFO - Setting up responsive UI
+2025-08-08 22:16:01,955 - DataAnalyst - INFO - UI setup complete: 1000x750, scale: 1.00
+2025-08-08 22:16:01,955 - DataAnalyst - INFO - Creating UI widgets
+2025-08-08 22:16:01,974 - DataAnalyst - INFO - UI widgets created successfully
+2025-08-08 22:16:01,980 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:16:01,980 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:16:01,981 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:16:01,982 - DataAnalyst - INFO - Application initialization complete
+2025-08-08 22:16:02,101 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:16:04,466 - DataAnalyst - ERROR - Connection failed - Please check Ollama server is running
+2025-08-08 22:16:04,539 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:17:00,155 - DataAnalyst - INFO - Initializing Intelligent Data Analyst v1.7.0
+2025-08-08 22:17:00,155 - DataAnalyst - INFO - Setting up responsive UI
+2025-08-08 22:17:00,155 - DataAnalyst - INFO - UI setup complete: 1000x750, scale: 1.00
+2025-08-08 22:17:00,155 - DataAnalyst - INFO - Creating UI widgets
+2025-08-08 22:17:00,171 - DataAnalyst - INFO - UI widgets created successfully
+2025-08-08 22:17:00,177 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:17:00,177 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:17:00,178 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:17:00,178 - DataAnalyst - INFO - Application initialization complete
+2025-08-08 22:17:00,283 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:17:02,734 - DataAnalyst - ERROR - Connection failed - Please check Ollama server is running
+2025-08-08 22:17:02,838 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:54:06,009 - DataAnalyst - INFO - Initializing Intelligent Data Analyst v1.7.0
+2025-08-08 22:54:06,010 - DataAnalyst - INFO - Setting up responsive UI
+2025-08-08 22:54:06,011 - DataAnalyst - INFO - UI setup complete: 1000x750, scale: 1.00
+2025-08-08 22:54:06,011 - DataAnalyst - INFO - Creating UI widgets
+2025-08-08 22:54:06,026 - DataAnalyst - INFO - UI widgets created successfully
+2025-08-08 22:54:06,032 - DataAnalyst - INFO - Status: Fetching model list...
+2025-08-08 22:54:06,032 - DataAnalyst - INFO - Starting model refresh
+2025-08-08 22:54:06,033 - DataAnalyst - INFO - Fetching models from Ollama server
+2025-08-08 22:54:06,034 - DataAnalyst - INFO - Application initialization complete
+2025-08-08 22:54:06,100 - DataAnalyst - INFO - Validated 9 models from 9 total
+2025-08-08 22:54:06,101 - DataAnalyst - INFO - Successfully fetched 9 models
+2025-08-08 22:54:06,146 - DataAnalyst - INFO - API: REQUEST: GET http://192.168.1.13:11434/api/tags
+2025-08-08 22:54:06,147 - DataAnalyst - INFO - API: RESPONSE: 200 (0.07s)
+2025-08-08 22:54:06,147 - DataAnalyst - INFO - API: Response Size: 3044 bytes
+2025-08-08 22:54:06,149 - DataAnalyst - INFO - Status: Ready to analyze with gpt-oss:20b
+2025-08-08 22:54:06,150 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:54:06,152 - DataAnalyst - INFO - API: REQUEST: POST http://192.168.1.13:11434/api/show for capabilities
+2025-08-08 22:54:06,373 - DataAnalyst - INFO - API: RESPONSE: 200 for capabilities
+2025-08-08 22:54:16,721 - DataAnalyst - INFO - Status: Loading Excel file...
+2025-08-08 22:54:16,722 - DataAnalyst - INFO - Loading Excel file: C:/Users/draj/Downloads/Raj BTO Q2 2025.xlsx
+2025-08-08 22:54:16,722 - DataAnalyst - INFO - Loading Excel file: Raj BTO Q2 2025.xlsx
+2025-08-08 22:54:17,588 - DataAnalyst - INFO - Excel file loaded successfully: 2 sheets
+2025-08-08 22:54:17,689 - DataAnalyst - INFO - Status: Ready to ask questions
+2025-08-08 22:54:39,503 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 22:54:39,731 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: waht you understnad on this excel file ?...
+2025-08-08 22:54:39,735 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 22:55:28,525 - DataAnalyst - INFO - Response completed: confidence 0.80
+2025-08-08 22:55:28,531 - DataAnalyst - INFO - API: RESPONSE: 200 in 48.79s
+2025-08-08 22:55:29,268 - DataAnalyst - INFO - API: Response: 2310 characters, confidence: 0.80
+2025-08-08 22:55:29,269 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:56:55,931 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 22:56:55,932 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: if i ask you to find is there a particaulr employe...
+2025-08-08 22:56:55,938 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 22:57:09,332 - DataAnalyst - INFO - Response completed: confidence 0.50
+2025-08-08 22:57:09,358 - DataAnalyst - INFO - API: RESPONSE: 200 in 13.40s
+2025-08-08 22:57:09,362 - DataAnalyst - INFO - API: Response: 135 characters, confidence: 0.50
+2025-08-08 22:57:09,362 - DataAnalyst - INFO - Status: Ready
+2025-08-08 22:58:21,641 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 22:58:21,642 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: can you ifnd the employee name Rajvijay (may be th...
+2025-08-08 22:58:21,723 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 23:00:01,207 - DataAnalyst - INFO - Response completed: confidence 0.50
+2025-08-08 23:00:01,252 - DataAnalyst - INFO - API: RESPONSE: 200 in 99.56s
+2025-08-08 23:00:01,257 - DataAnalyst - INFO - API: Response: 0 characters, confidence: 0.50
+2025-08-08 23:00:01,257 - DataAnalyst - INFO - Status: Ready
+2025-08-08 23:00:28,000 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 23:00:28,001 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: why i have to verify manaually?...
+2025-08-08 23:00:28,103 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 23:00:46,017 - DataAnalyst - INFO - Response completed: confidence 0.80
+2025-08-08 23:00:46,061 - DataAnalyst - INFO - API: RESPONSE: 200 in 18.01s
+2025-08-08 23:00:46,066 - DataAnalyst - INFO - API: Response: 1210 characters, confidence: 0.80
+2025-08-08 23:00:46,067 - DataAnalyst - INFO - Status: Ready
+2025-08-08 23:05:48,190 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 23:05:48,191 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: is there  name called sultan is there in this exce...
+2025-08-08 23:05:48,198 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 23:06:07,275 - DataAnalyst - INFO - Response completed: confidence 0.50
+2025-08-08 23:06:07,312 - DataAnalyst - INFO - API: RESPONSE: 200 in 19.08s
+2025-08-08 23:06:07,320 - DataAnalyst - INFO - API: Response: 170 characters, confidence: 0.50
+2025-08-08 23:06:07,321 - DataAnalyst - INFO - Status: Ready
+2025-08-08 23:06:37,913 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 23:06:37,913 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: is there  name called Rajvijay is there in this ex...
+2025-08-08 23:06:38,021 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 23:06:52,612 - DataAnalyst - INFO - Response completed: confidence 0.60
+2025-08-08 23:06:52,710 - DataAnalyst - INFO - API: RESPONSE: 200 in 14.70s
+2025-08-08 23:06:52,715 - DataAnalyst - INFO - API: Response: 131 characters, confidence: 0.60
+2025-08-08 23:06:52,715 - DataAnalyst - INFO - Status: Ready
+2025-08-08 23:07:25,820 - DataAnalyst - INFO - Status: Analyzing data with LLM...
+2025-08-08 23:07:25,822 - DataAnalyst - INFO - Getting response from gpt-oss:20b for query: can you tell Rajvijay is categoriezed as complaint...
+2025-08-08 23:07:25,919 - DataAnalyst - INFO - API: REQUEST: Sending query to gpt-oss:20b
+2025-08-08 23:18:37,719 - DataAnalyst - INFO - Chat cleared by user
+2025-08-08 23:18:47,653 - DataAnalyst - INFO - Chat cleared by user
+2025-08-08 23:18:50,991 - DataAnalyst - INFO - Status: Ready to analyze with qwen3:30b
+2025-08-08 23:18:50,995 - DataAnalyst - INFO - API: REQUEST: POST http://192.168.1.13:11434/api/show for capabilities
+2025-08-08 23:18:51,105 - DataAnalyst - INFO - API: RESPONSE: 200 for capabilities
+2025-08-08 23:18:55,040 - DataAnalyst - INFO - Chat cleared by user
